@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#474747" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>脚本帳</title>
+    <script type="module" crossorigin src="./index-BiC9HdRy.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-B1GdqFLh.css">
+  </head>
+  <body>
+    <main>
+      <h1>脚本帳</h1>
+      <p id="startup-status" role="status">読み込み中…</p>
+      <section class="drive-check" aria-labelledby="drive-check-title">
+        <h2 id="drive-check-title">Googleログインの確認</h2>
+        <p>Google Driveの「脚本帳」フォルダーにテストファイルを作り、同じ内容を読み戻します。</p>
+        <p id="drive-launch-mode" hidden>ホーム画面から開いています。</p>
+        <button id="drive-check-button" type="button" disabled>Googleにログインして検証</button>
+        <p id="drive-check-status" role="status">検証ページを準備しています。</p>
+      </section>
+    </main>
+  </body>
+</html>
